@@ -1,0 +1,1157 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "name": "rexkit",
+      "url": "https://github.com/snipeship/rexkit",
+      "category": "Sessions and workspaces",
+      "description": "Session manager with a file picker and tmux-style keybindings."
+    },
+    {
+      "name": "raycast-rex-sessions",
+      "url": "https://github.com/esttorhe/raycast-rex-sessions",
+      "category": "Sessions and workspaces",
+      "description": "Raycast extension for switching sessions, sesh entries, and zoxide directories."
+    },
+    {
+      "name": "rex-sessionizer",
+      "url": "https://github.com/haxybaxy/rex-sessionizer",
+      "category": "Sessions and workspaces",
+      "description": "Floating fzf project picker that opens or creates a directory's session."
+    },
+    {
+      "name": "herdr2rex",
+      "url": "https://github.com/tornikegomareli/herdr2rex",
+      "category": "Sessions and workspaces",
+      "description": "Imports herdr workspaces into Rex, including resumable agent conversations."
+    },
+    {
+      "name": "rex-sessions by arnold-c",
+      "url": "https://github.com/arnold-c/rex-sessions",
+      "category": "Sessions and workspaces",
+      "description": "Fuzzy session and project picker with pinned sessions and remote servers."
+    },
+    {
+      "name": "resh",
+      "url": "https://github.com/CruelAddict/resh",
+      "category": "Sessions and workspaces",
+      "description": "Native macOS session manager with project discovery and an agent view."
+    },
+    {
+      "name": "rex-sessions-alfred",
+      "url": "https://github.com/LouLouLibs/rex-sessions-alfred",
+      "category": "Sessions and workspaces",
+      "description": "Alfred workflow for finding and switching to local and remote Rex tabs."
+    },
+    {
+      "name": "rexp",
+      "url": "https://github.com/itsjustaplant/rexp",
+      "category": "Sessions and workspaces",
+      "description": "Saves and launches project workspaces defined in YAML."
+    },
+    {
+      "name": "sex",
+      "url": "https://github.com/rtuszik/sex",
+      "category": "Sessions and workspaces",
+      "description": "Session picker combining Rex sessions, sesh config, and zoxide directories."
+    },
+    {
+      "name": "rex-sessionizer by 0xViva",
+      "url": "https://github.com/0xViva/rex-sessionizer",
+      "category": "Sessions and workspaces",
+      "description": "Fzf project switcher that opens sessions and runs configured commands."
+    },
+    {
+      "name": "hatch",
+      "url": "https://github.com/gcacoutinho/rex-hatch",
+      "category": "Sessions and workspaces",
+      "description": "Creates sessions from per-project Lua layout files, with an fzf picker."
+    },
+    {
+      "name": "ghostmux",
+      "url": "https://github.com/jackkeller/ghostmux",
+      "category": "Sessions and workspaces",
+      "description": "Launches YAML-defined sessions, tabs, and pane layouts on macOS."
+    },
+    {
+      "name": "lazyrex",
+      "url": "https://github.com/rbobillot/lazyrex",
+      "category": "Sessions and workspaces",
+      "description": "Terminal UI for managing sessions, windows, and panes across Rex servers."
+    },
+    {
+      "name": "rex-workspaces",
+      "url": "https://github.com/agarun/rex-workspaces",
+      "category": "Sessions and workspaces",
+      "description": "Saves and launches Rex workspaces with pane layouts, folders, and commands."
+    },
+    {
+      "name": "Raptor",
+      "url": "https://github.com/alienxp03/raptor",
+      "category": "Sessions and workspaces",
+      "description": "Launcher for macOS that opens Rex sessions, projects, and Git worktrees."
+    },
+    {
+      "name": "summon",
+      "url": "https://github.com/juan294/summon",
+      "category": "Sessions and workspaces",
+      "description": "CLI that launches multi-pane project workspaces as Rex sessions, with layout presets."
+    },
+    {
+      "name": "rex-projects",
+      "url": "https://github.com/almonk/rex-projects",
+      "category": "Sessions and workspaces",
+      "description": "Opens sessions in projects and existing or new Git worktrees through native pickers."
+    },
+    {
+      "name": "git-wt",
+      "url": "https://github.com/alde/git-wt",
+      "category": "Sessions and workspaces",
+      "description": "Opens Git worktrees in branch tabs grouped into one Rex session per repository."
+    },
+    {
+      "name": "rox",
+      "url": "https://github.com/chrisdmacrae/rox",
+      "category": "Sessions and workspaces",
+      "description": "Creates project workspaces in containers or Tart VMs with their own checkout, Rex server, and sessions."
+    },
+    {
+      "name": "rexume",
+      "url": "https://github.com/Entwining/rexume",
+      "category": "Recovery",
+      "description": "Restores sessions and agent conversations after the Rex server stops."
+    },
+    {
+      "name": "rexurrect",
+      "url": "https://github.com/cemcatik/rexurrect",
+      "category": "Recovery",
+      "description": "Saves and recreates sessions after a crash or reboot, like tmux-resurrect."
+    },
+    {
+      "name": "rex-sessions",
+      "url": "https://github.com/AlbertoBarrago/rex-sessions",
+      "category": "Recovery",
+      "description": "Saves and restores layouts and working directories, with macOS autosave."
+    },
+    {
+      "name": "rex-agent-archive",
+      "url": "https://github.com/unknowntheory/rex-agent-archive",
+      "category": "Recovery",
+      "description": "Archives Claude Code and Codex conversations when tabs close, to resume later."
+    },
+    {
+      "name": "rex-agent-resume",
+      "url": "https://github.com/YangJonghun/rex-agent-resume",
+      "category": "Recovery",
+      "description": "Resumes coding agents in their original panes after a server restart on macOS."
+    },
+    {
+      "name": "rex-restore-claude",
+      "url": "https://github.com/marfillaster/rex-restore-claude",
+      "category": "Recovery",
+      "description": "Puts a Claude Code resume command in each pane's prompt after a restart."
+    },
+    {
+      "name": "rex-recover",
+      "url": "https://github.com/nexxai/rex-recover",
+      "category": "Recovery",
+      "description": "Relaunches monitored commands in their original terminals after a Rex server restart."
+    },
+    {
+      "name": "rex-agents",
+      "url": "https://github.com/oliver-kriska/rex-agents",
+      "category": "Recovery",
+      "description": "Restores Claude Code and Amp conversations after restarts and saves projects to reopen later."
+    },
+    {
+      "name": "rex-resurrect",
+      "url": "https://github.com/ekristen/rex-resurrect",
+      "category": "Recovery",
+      "description": "Resumes Claude Code, Codex, and Copilot CLI conversations in their original panes after restarts."
+    },
+    {
+      "name": "nvim-osc7577",
+      "url": "https://github.com/jeffrom/nvim-osc7577",
+      "category": "Recovery",
+      "description": "Lets Rex resume Neovim sessions through OSC 7577."
+    },
+    {
+      "name": "opencode-osc7577",
+      "url": "https://github.com/oriori1703/opencode-osc7577",
+      "category": "Recovery",
+      "description": "Reports OpenCode sessions through OSC 7577 so Rex can resume them after a restart."
+    },
+    {
+      "name": "RexPocket",
+      "url": "https://github.com/leizhiyuan/rexpocket",
+      "category": "Clients",
+      "description": "Android client for browsing sessions and sending input (build from source)."
+    },
+    {
+      "name": "Rexling",
+      "url": "https://github.com/shulhi/rexling",
+      "category": "Clients",
+      "description": "Unofficial Android client for Rex terminals across servers over Tailscale."
+    },
+    {
+      "name": "rexc",
+      "url": "https://github.com/Nam0101/rexc",
+      "category": "Clients",
+      "description": "Android client with sessions, terminals, and an inbox for blocked agents."
+    },
+    {
+      "name": "Rhubarb",
+      "url": "https://github.com/Joshua-Wise/rhubarb",
+      "category": "Clients",
+      "description": "Unofficial Android client with live terminals and agent alerts over Tailscale."
+    },
+    {
+      "name": "rexia",
+      "url": "https://github.com/hackrdotsh/rexia",
+      "category": "Clients",
+      "description": "Unofficial native Linux client built on GPUI, themed by Noctalia (build from source)."
+    },
+    {
+      "name": "Chompy",
+      "url": "https://github.com/jeffarese/chompy",
+      "category": "Clients",
+      "description": "Unofficial Android client with an agent board and terminal access across Rex servers."
+    },
+    {
+      "name": "Rexling M",
+      "url": "https://github.com/mikeyobrien/rexling",
+      "category": "Clients",
+      "description": "Android fork of Rexling with a unified switcher and layouts for phones and foldables."
+    },
+    {
+      "name": "ColliePWA",
+      "url": "https://github.com/AltanS/collie",
+      "category": "Clients",
+      "description": "Self-hosted mobile web app with experimental support for reading and replying to agents in Rex."
+    },
+    {
+      "name": "Chuchu",
+      "url": "https://github.com/jossephus/chuchu",
+      "category": "Clients",
+      "description": "Android SSH client with a built-in Rex connection for browsing sessions and opening panes over Tailscale."
+    },
+    {
+      "name": "rweb",
+      "url": "https://github.com/lexlapax/rweb",
+      "category": "Clients",
+      "description": "Web client for viewing and controlling Rex sessions from a phone, tablet, or laptop."
+    },
+    {
+      "name": "Rex Client for Linux",
+      "url": "https://github.com/moejay/rex-client-linux-temp",
+      "category": "Clients",
+      "description": "Unofficial alpha Linux client with sessions, tabs, and split panes (build from source; Rex API revision 13)."
+    },
+    {
+      "name": "TermRover",
+      "url": "https://termrover.sh/",
+      "category": "Clients",
+      "description": "iOS and Android terminal client for Rex sessions, tabs, and native panes over SSH."
+    },
+    {
+      "name": "Herdr (Rex-backend fork)",
+      "url": "https://github.com/nicosuave/herdr-app/tree/rex-backend",
+      "category": "Clients",
+      "description": "Source-build desktop client that maps Herdr spaces, tabs, and splits to local Rex sessions (rex-backend branch only)."
+    },
+    {
+      "name": "rex-agent-kit",
+      "url": "https://github.com/theJiawen/rex-agent-kit",
+      "category": "Coding agents",
+      "description": "Tiles every tab into one grid and back, plus a key for a Claude Code tab."
+    },
+    {
+      "name": "ah",
+      "url": "https://github.com/david-crespo/ah",
+      "category": "Coding agents",
+      "description": "HTML tools such as dashboards and diff viewers that talk back to your agent."
+    },
+    {
+      "name": "Amber",
+      "url": "https://amber.benhid.dev/",
+      "category": "Coding agents",
+      "description": "Suggests `CLAUDE.md` changes when a Claude Code session goes idle."
+    },
+    {
+      "name": "Pi runbook",
+      "url": "https://github.com/polo871209/dotfiles/tree/main/.pi/agent/extensions/runbook",
+      "category": "Coding agents",
+      "description": "Turns commands from Pi agents into steps you run, paste, or copy."
+    },
+    {
+      "name": "rexgram",
+      "url": "https://github.com/beejmaxx/rexgram",
+      "category": "Coding agents",
+      "description": "Talk to the Claude Code and Codex agents in your panes from Telegram."
+    },
+    {
+      "name": "rex-launch",
+      "url": "https://github.com/nicosuave/rex-launch",
+      "category": "Coding agents",
+      "description": "Popup that launches Claude Code or Codex with a prompt in a new Git worktree."
+    },
+    {
+      "name": "rex-mcp-bridge",
+      "url": "https://github.com/fatwang2/rex-mcp-bridge",
+      "category": "Coding agents",
+      "description": "MCP server that lets agents read and run commands in visible Rex windows."
+    },
+    {
+      "name": "rex-agent-relay",
+      "url": "https://github.com/civitaspo/rex-agent-relay",
+      "category": "Coding agents",
+      "description": "Relays turns and changed files between paired Claude Code and Codex agents."
+    },
+    {
+      "name": "Rex extensions for Claude Code",
+      "url": "https://github.com/evgeny-golubev/rex-extensions",
+      "category": "Coding agents",
+      "description": "Adds an activity sidecar, conversation recovery, and file previews on macOS."
+    },
+    {
+      "name": "clnkr",
+      "url": "https://github.com/clnkr-ai/clnkr",
+      "category": "Coding agents",
+      "description": "Coding agent CLI that reports its state to Rex's status indicators."
+    },
+    {
+      "name": "hermes-rex",
+      "url": "https://github.com/vanhoof/hermes-rex",
+      "category": "Coding agents",
+      "description": "Hermes Agent plugin for Rex program status and pane context."
+    },
+    {
+      "name": "rex-grokbot-bridge",
+      "url": "https://github.com/smarzban/rex-grokbot-bridge",
+      "category": "Coding agents",
+      "description": "MCP and webhook bridge that lets Grok Bot inspect and control Rex panes."
+    },
+    {
+      "name": "tr3x",
+      "url": "https://github.com/macnason/tr3x",
+      "category": "Coding agents",
+      "description": "Shows T3 Code conversations as Rex tabs, with replies sent back to T3."
+    },
+    {
+      "name": "barbasol-can",
+      "url": "https://github.com/pthm/barbasol-can",
+      "category": "Coding agents",
+      "description": "Moves Claude Code, Codex, and OpenCode conversations to another Rex host."
+    },
+    {
+      "name": "rex-claude",
+      "url": "https://www.aitmpl.com/component/skill/productivity/rex-claude",
+      "category": "Coding agents",
+      "description": "Claude Code skill that opens and drives other Claude Code sessions in panes."
+    },
+    {
+      "name": "pi-rex-agents",
+      "url": "https://github.com/JohnWJ-co/pi-rex-agents",
+      "category": "Coding agents",
+      "description": "Runs Pi subagents in Rex panes, tabs, or minimized layers and returns results automatically."
+    },
+    {
+      "name": "rexagents",
+      "url": "https://github.com/fcibecchini/rexagents",
+      "category": "Coding agents",
+      "description": "Opens Claude Code background sessions in Rex panes and reports their Activity status."
+    },
+    {
+      "name": "pi-rex-terminal",
+      "url": "https://github.com/schpet/pi-rex-terminal",
+      "category": "Coding agents",
+      "description": "Pi extension that opens your own shell through Rex in the agent's input area."
+    },
+    {
+      "name": "rex-teams",
+      "url": "https://github.com/campfireshuffle/rex-teams",
+      "category": "Coding agents",
+      "description": "Skill that lets agents spawn subagents in Rex tabs and collect their reports."
+    },
+    {
+      "name": "rex-config",
+      "url": "https://github.com/johnstegeman/rex-config",
+      "category": "Coding agents",
+      "description": "Claims beads and launches agents in new worktree tabs using worktrunk and native prompts."
+    },
+    {
+      "name": "pi-rex-agents by maxpaulus43",
+      "url": "https://github.com/maxpaulus43/pi-rex-agents",
+      "category": "Coding agents",
+      "description": "Launches named Pi subagents in interactive panes on local or remote Rex hosts."
+    },
+    {
+      "name": "pi-rex-btw",
+      "url": "https://github.com/maxpaulus43/pi-rex-btw",
+      "category": "Coding agents",
+      "description": "Opens a floating Pi side chat while keeping the main conversation in its pane."
+    },
+    {
+      "name": "pi-rex-shell",
+      "url": "https://github.com/maxpaulus43/pi-rex-shell",
+      "category": "Coding agents",
+      "description": "Runs background shell jobs in interactive Rex panes and returns their output to Pi."
+    },
+    {
+      "name": "rex-tg",
+      "url": "https://github.com/arrokh/rex-tg",
+      "category": "Coding agents",
+      "description": "Connects Telegram topics to Pi, Claude Code, and Codex sessions running in Rex on a Mac."
+    },
+    {
+      "name": "rex-gascity",
+      "url": "https://github.com/docbobo/rex-gascity",
+      "category": "Coding agents",
+      "description": "Runs Gas City agents in native Rex panes."
+    },
+    {
+      "name": "Agent Letterbox for Rex",
+      "url": "https://github.com/SimonMallas/agent-letterbox-rex",
+      "category": "Coding agents",
+      "description": "Delivers local messages between coding agents and alerts recipients in their Rex panes."
+    },
+    {
+      "name": "mic-serve",
+      "url": "https://github.com/slevin-7/mic-serve",
+      "category": "Coding agents",
+      "description": "Forwards Mac microphone audio over SSH for Claude Code dictation in remote Linux Rex sessions."
+    },
+    {
+      "name": "bullpen",
+      "url": "https://github.com/jacobabahn/bullpen",
+      "category": "Coding agents",
+      "description": "Runs coordinator and worker agents in Rex panes with isolated Git worktrees, reviewers, and a task board."
+    },
+    {
+      "name": "rex-radar",
+      "url": "https://github.com/hecspc/rex-radar",
+      "category": "Agent dashboards",
+      "description": "Menu bar, widget, iPhone, and Watch apps for Claude agents (build from source)."
+    },
+    {
+      "name": "rexboard",
+      "url": "https://github.com/vanducng/rexboard",
+      "category": "Agent dashboards",
+      "description": "Attention board showing which agent panes are waiting, and for how long."
+    },
+    {
+      "name": "cheap-rex-display",
+      "url": "https://github.com/yethranayeh/cheap-rex-display",
+      "category": "Agent dashboards",
+      "description": "ESP32 desk display that shows agent status and blinks when one needs you."
+    },
+    {
+      "name": "ai-usage",
+      "url": "https://github.com/trishtzy/ai-usage",
+      "category": "Agent dashboards",
+      "description": "Tracks Claude Code, Codex, and other AI usage limits inside Rex."
+    },
+    {
+      "name": "rex-usage",
+      "url": "https://github.com/AlbertoBarrago/rex-usage",
+      "category": "Agent dashboards",
+      "description": "Claude Code and Codex usage dashboard with token charts and cost estimates."
+    },
+    {
+      "name": "Shepherd",
+      "url": "https://github.com/getshepherd/shepherd",
+      "category": "Agent dashboards",
+      "description": "Desktop agent dashboard with an experimental Rex backend on macOS."
+    },
+    {
+      "name": "Opscope mux-activity",
+      "url": "https://github.com/stealth-factory/opscope/tree/main/widgets/src/widgets/mux-activity",
+      "category": "Agent dashboards",
+      "description": "Lists Rex agents and processes by how much attention they need."
+    },
+    {
+      "name": "rexpad",
+      "url": "https://github.com/almonk/rexpad",
+      "category": "Agent dashboards",
+      "description": "Live agent todo lists rendered beside the agent."
+    },
+    {
+      "name": "rex-micro",
+      "url": "https://github.com/JiehoonKwak/rex-micro",
+      "category": "Agent dashboards",
+      "description": "Turns a Work Louder Codex Micro into an agent status display and controller."
+    },
+    {
+      "name": "rexq",
+      "url": "https://github.com/tfcace/rexq",
+      "category": "Agent dashboards",
+      "description": "Floating inbox for questions and decisions from Claude Code and Pi."
+    },
+    {
+      "name": "Tea",
+      "url": "https://github.com/ianiv/tea",
+      "category": "Agent dashboards",
+      "description": "Menu bar monitor for macOS that jumps to Claude Code panes (build from source)."
+    },
+    {
+      "name": "agentmeter",
+      "url": "https://github.com/SaeedNoshadi89/agentmeter",
+      "category": "Agent dashboards",
+      "description": "Shows remaining Claude Code and Codex usage limits in a popup or pane."
+    },
+    {
+      "name": "Rex's Tail",
+      "url": "https://github.com/travelingflwr/rex-tail",
+      "category": "Agent dashboards",
+      "description": "Panel beside Rex on macOS showing agent activity and weather (build from source)."
+    },
+    {
+      "name": "rex-agents",
+      "url": "https://github.com/irfn/rex-agents",
+      "category": "Agent dashboards",
+      "description": "Agent sidebar across hosts that jumps to agents waiting for input."
+    },
+    {
+      "name": "DeckShep",
+      "url": "https://github.com/kotler/DeckShep",
+      "category": "Agent dashboards",
+      "description": "Stream Deck controller for Codex and Claude Code sessions in Rex on macOS."
+    },
+    {
+      "name": "magi",
+      "url": "https://github.com/felitrejos/magi",
+      "category": "Agent dashboards",
+      "description": "Monitors and controls Claude Code and Codex sessions across machines from a Rex pane."
+    },
+    {
+      "name": "agyscope",
+      "url": "https://github.com/daehyeok/agyscope",
+      "category": "Agent dashboards",
+      "description": "Floating panel showing Antigravity (`agy`) subagent trees and live transcripts across hosts."
+    },
+    {
+      "name": "Creator Micro for AI agents",
+      "url": "https://github.com/codwats/creator-micro-agents",
+      "category": "Agent dashboards",
+      "description": "Displays Rex agent status on a Work Louder Creator Micro v1 and jumps to the agent needing attention."
+    },
+    {
+      "name": "Plannotator Inbox",
+      "url": "https://github.com/backnotprop/plannotator#plannotator-inbox",
+      "category": "Agent dashboards",
+      "description": "Collects agent questions and files for review and lets you jump to the agent’s Rex pane."
+    },
+    {
+      "name": "rex-navigator.nvim",
+      "url": "https://github.com/baggiponte/rex-navigator.nvim",
+      "category": "Editors",
+      "description": "`Ctrl-h/j/k/l` across Neovim windows and Rex panes, like vim-tmux-navigator."
+    },
+    {
+      "name": "smart-splits-backend-rex",
+      "url": "https://github.com/rawnly/smart-splits-backend-rex",
+      "category": "Editors",
+      "description": "Rex backend for smart-splits.nvim: navigate and resize across Neovim and Rex."
+    },
+    {
+      "name": "nvim-rex",
+      "url": "https://github.com/theboxer/nvim-rex",
+      "category": "Editors",
+      "description": "Seamless navigation between Neovim and Rex."
+    },
+    {
+      "name": "neorex",
+      "url": "https://github.com/alexrlocke/neorex",
+      "category": "Editors",
+      "description": "Neovim frontend for macOS that maps editor splits to Rex panes."
+    },
+    {
+      "name": "colorrex.nvim",
+      "url": "https://github.com/reklai/colorrex.nvim",
+      "category": "Editors",
+      "description": "Neovim colorscheme built from Rex's terminal palette, updated live."
+    },
+    {
+      "name": "navigator.nvim",
+      "url": "https://github.com/omenlog/neovim-navigator",
+      "category": "Editors",
+      "description": "Moves focus between Neovim splits and Rex panes with the same keys."
+    },
+    {
+      "name": "lazyrex.nvim",
+      "url": "https://github.com/omenlog/lazyrex",
+      "category": "Editors",
+      "description": "Persistent LazyGit float that opens files in the originating Neovim."
+    },
+    {
+      "name": "vim-rex-navigator",
+      "url": "https://github.com/pankrashin/vim-rex-navigator",
+      "category": "Editors",
+      "description": "Focus, move, resize, and close Vim windows and Rex panes with the same keys."
+    },
+    {
+      "name": "rex-runner.nvim",
+      "url": "https://github.com/oligot/rex-runner.nvim",
+      "category": "Editors",
+      "description": "Port of vim-tmux-runner: sends lines and commands to a scratch pane."
+    },
+    {
+      "name": "Rexel",
+      "url": "https://github.com/dakra/rexel",
+      "category": "Editors",
+      "description": "Emacs client for attaching to Rex sessions and managing terminals through Ghostel."
+    },
+    {
+      "name": "sidekick-rex.nvim",
+      "url": "https://github.com/gonstoll/sidekick-rex.nvim",
+      "category": "Editors",
+      "description": "Lets sidekick.nvim use Rex as its terminal multiplexer backend."
+    },
+    {
+      "name": "vim-dispatch-extras",
+      "url": "https://github.com/trekdemo/vim-dispatch-extras",
+      "category": "Editors",
+      "description": "Rex strategy for [dispatch.vim](https://github.com/tpope/vim-dispatch) that runs `:Make` in a Rex block and loads its output into quickfix."
+    },
+    {
+      "name": "neopane",
+      "url": "https://github.com/spiritledsoftware/neopane",
+      "category": "Editors",
+      "description": "Opens Neovim windows as native Rex panes sharing one editor process."
+    },
+    {
+      "name": "rex-nvim",
+      "url": "https://github.com/AlbertoBarrago/rex-nvim",
+      "category": "Editors",
+      "description": "Opens files from Rex links or Finder in the project’s Neovim session inside Rex on macOS."
+    },
+    {
+      "name": "gvim",
+      "url": "https://github.com/tbxark/gvim",
+      "category": "Editors",
+      "description": "Terminal editor that opens files and reviews diffs in a floating Rex window."
+    },
+    {
+      "name": "rex-scry",
+      "url": "https://github.com/AlbertoBarrago/rex-scry",
+      "category": "Editors",
+      "description": "Collects diagnostics from command output and opens the selected location in Neovim from the Rex command palette."
+    },
+    {
+      "name": "rex-types",
+      "url": "https://github.com/jocades/rex-types",
+      "category": "Editors",
+      "description": "Adds Lua language server completions, type information, and hover documentation for the Rex Lua API."
+    },
+    {
+      "name": "rexdiff",
+      "url": "https://github.com/rednafi/rexdiff",
+      "category": "Code review",
+      "description": "Review what a coding agent changed without leaving Rex, like herdr-reviewr."
+    },
+    {
+      "name": "reviewr.nvim",
+      "url": "https://github.com/paul-enz/reviewr.nvim",
+      "category": "Code review",
+      "description": "Review Git diffs in Neovim and send line comments to an agent in Rex."
+    },
+    {
+      "name": "tuicr",
+      "url": "https://github.com/agavra/tuicr",
+      "category": "Code review",
+      "description": "Terminal diff reviewer with line comments, plus a skill to open it in Rex."
+    },
+    {
+      "name": "rexdiff by victorvf",
+      "url": "https://github.com/victorvf/rexdiff",
+      "category": "Code review",
+      "description": "Live file tree and Git diffs in a pane, with staging and commits."
+    },
+    {
+      "name": "rexamine",
+      "url": "https://github.com/segersniels/rexamine",
+      "category": "Code review",
+      "description": "Review local changes or a GitHub PR and send line comments to your agent."
+    },
+    {
+      "name": "rex.nvim",
+      "url": "https://github.com/rawnly/rex.nvim",
+      "category": "Code review",
+      "description": "Annotate code in Neovim and send comments to a coding agent in Rex."
+    },
+    {
+      "name": "rex-relay.nvim",
+      "url": "https://github.com/crierr/rex-relay.nvim",
+      "category": "Code review",
+      "description": "Sends file:line references and review comments from Neovim to agents in Rex."
+    },
+    {
+      "name": "Annorex",
+      "url": "https://github.com/devararishivian/annorex",
+      "category": "Code review",
+      "description": "Annotates Claude Code, Pi, and OpenCode replies and files in a Rex pane and sends the notes back."
+    },
+    {
+      "name": "Rex Annotation",
+      "url": "https://github.com/arrokh/rex-annotation",
+      "category": "Code review",
+      "description": "Annotates agent replies in Neovim and inserts quoted feedback into the original conversation’s draft."
+    },
+    {
+      "name": "Plannotator TUI",
+      "url": "https://github.com/plannotator/plannotator-tui#rex-annotate",
+      "category": "Code review",
+      "description": "Reviews Git diffs and documents in Rex and sends annotations to a coding agent."
+    },
+    {
+      "name": "Pane Switcher for Rex",
+      "url": "https://github.com/Kristijan/pane-switcher-for-rex",
+      "category": "Pickers and navigation",
+      "description": "Native macOS picker that searches panes across local and remote hosts."
+    },
+    {
+      "name": "rex-opener",
+      "url": "https://github.com/shaheislam/rex-opener",
+      "category": "Pickers and navigation",
+      "description": "Open URLs and file paths from terminal output with configurable keybindings."
+    },
+    {
+      "name": "Tab Numbers for Rex",
+      "url": "https://github.com/manishprivet/.dotfiles/tree/main/.config/rex/extensions/tab-numbers",
+      "category": "Pickers and navigation",
+      "description": "Numbers tab titles to match indexed keyboard shortcuts on macOS."
+    },
+    {
+      "name": "rex-worktrunk",
+      "url": "https://github.com/haxybaxy/rex-worktrunk",
+      "category": "Pickers and navigation",
+      "description": "Fzf pickers for Git worktrees through worktrunk, with a session per worktree."
+    },
+    {
+      "name": "sshpick",
+      "url": "https://github.com/calvindotnow/sshpick",
+      "category": "Pickers and navigation",
+      "description": "Floating SSH host picker that opens connections in named tabs."
+    },
+    {
+      "name": "Rex Worktrees",
+      "url": "https://github.com/samuelho-dev/rex-worktrees",
+      "category": "Pickers and navigation",
+      "description": "Picker for Git worktrees and Jujutsu workspaces in Rex sessions."
+    },
+    {
+      "name": "Rex copy-mode",
+      "url": "https://github.com/CJNE/rex-copy-mode",
+      "category": "Pickers and navigation",
+      "description": "Opens scrollback in a Neovim overlay for keyboard search and copying."
+    },
+    {
+      "name": "rex-open",
+      "url": "https://github.com/HaydenMeloche/rex-open",
+      "category": "Pickers and navigation",
+      "description": "Picks files, links, commands, and SQL from pane output to open or copy."
+    },
+    {
+      "name": "rex-fzf-url",
+      "url": "https://github.com/devert/rex-fzf-url",
+      "category": "Pickers and navigation",
+      "description": "Floating fzf picker for opening or copying URLs from pane scrollback."
+    },
+    {
+      "name": "rex-fingers",
+      "url": "https://github.com/xeind/rex-fingers",
+      "category": "Pickers and navigation",
+      "description": "Letter hints to copy paths, URLs, and hashes from a pane, like tmux-fingers."
+    },
+    {
+      "name": "fzf-rex",
+      "url": "https://github.com/tru2dagame/fzf-rex",
+      "category": "Pickers and navigation",
+      "description": "Runs fzf in a native Rex popup, with tmux support and inline fallback."
+    },
+    {
+      "name": "rex-file-picker",
+      "url": "https://github.com/daehyeok/rex-file-picker",
+      "category": "Pickers and navigation",
+      "description": "Floating fzf file and directory picker with previews for local and remote panes."
+    },
+    {
+      "name": "rex-fzf-links",
+      "url": "https://github.com/daehyeok/rex-fzf-links",
+      "category": "Pickers and navigation",
+      "description": "Floating fzf picker for URLs, files, and custom patterns with context previews on macOS."
+    },
+    {
+      "name": "rex-hints",
+      "url": "https://github.com/jmayaalv/rex-hints",
+      "category": "Pickers and navigation",
+      "description": "Adds keyboard hints to copy, open, edit, or jump to text in a pane."
+    },
+    {
+      "name": "rex-thumbs",
+      "url": "https://github.com/chaosteil/rex-thumbs",
+      "category": "Pickers and navigation",
+      "description": "Copies or pastes paths, URLs, and hashes from a pane using letter hints."
+    },
+    {
+      "name": "RexJump for VibeIsland",
+      "url": "https://github.com/mvdevries/rexjump-for-vibeisland",
+      "category": "Pickers and navigation",
+      "description": "Jumps from Vibe Island sessions to their exact Rex panes on macOS."
+    },
+    {
+      "name": "zop",
+      "url": "https://github.com/theherk/zop",
+      "category": "Pickers and navigation",
+      "description": "Supplies a Rex project picker with repositories and directories ranked by zoxide."
+    },
+    {
+      "name": "Rex Markdown for Pi",
+      "url": "https://github.com/jal-co/jalco-dotfiles/tree/main/tools/rex-markdown",
+      "category": "Previews and media",
+      "description": "Previews Markdown links from Pi beside the originating pane on macOS."
+    },
+    {
+      "name": "krd",
+      "url": "https://github.com/zzjcool/krd",
+      "category": "Previews and media",
+      "description": "Shows and controls a macOS desktop in a Rex pane over SSH with Kitty graphics."
+    },
+    {
+      "name": "tkmp",
+      "url": "https://github.com/tfcace/tkmp",
+      "category": "Previews and media",
+      "description": "Live Markdown and Mermaid previews in a pane through Kitty graphics."
+    },
+    {
+      "name": "md-viewer",
+      "url": "https://github.com/good-banana/rexworks/tree/main/md-viewer",
+      "category": "Previews and media",
+      "description": "Renders Markdown in a Rex pane with links, search, and live updates."
+    },
+    {
+      "name": "rexshow",
+      "url": "https://github.com/wcwung/rexshow",
+      "category": "Previews and media",
+      "description": "Shows screenshots and screen recordings beside your coding agents."
+    },
+    {
+      "name": "rex-canvas",
+      "url": "https://github.com/AlbertoBarrago/rex-canvas",
+      "category": "Previews and media",
+      "description": "Watches a PNG and shows updates in a pane beside the agent."
+    },
+    {
+      "name": "rex-typst",
+      "url": "https://github.com/CiaranMcDonnell/rex-typst",
+      "category": "Previews and media",
+      "description": "Live Typst preview in a Rex pane, including unsaved Neovim buffers."
+    },
+    {
+      "name": "scrcpyt",
+      "url": "https://github.com/leset0ng/scrcpyt",
+      "category": "Previews and media",
+      "description": "Mirrors and controls Android devices in Rex through scrcpy and Kitty graphics."
+    },
+    {
+      "name": "rex-sim",
+      "url": "https://github.com/wobsoriano/rex-sim",
+      "category": "Previews and media",
+      "description": "Shows and controls iOS simulators and Android emulators in panes on macOS."
+    },
+    {
+      "name": "rex-md-viewer",
+      "url": "https://github.com/zztkm/rex-md-viewer",
+      "category": "Previews and media",
+      "description": "Previews Markdown in a reusable Rex split pane with live updates."
+    },
+    {
+      "name": "Leaf",
+      "url": "https://github.com/DeepanshuMishraa/leaf",
+      "category": "Previews and media",
+      "description": "Reads documents and reviews diffs in Rex, with selections sent to coding agents."
+    },
+    {
+      "name": "mddog",
+      "url": "https://github.com/qu8n/mddog",
+      "category": "Previews and media",
+      "description": "Renders Markdown with images, diagrams, and live reload in Rex on macOS."
+    },
+    {
+      "name": "rexsim",
+      "url": "https://github.com/krozniata/rexsim",
+      "category": "Previews and media",
+      "description": "Lets coding agents open iOS simulators and Android emulators in a pane beside them."
+    },
+    {
+      "name": "Peek",
+      "url": "https://github.com/terryops/peek",
+      "category": "Previews and media",
+      "description": "Shows agent files in floating macOS preview cards with shortcuts back to the originating Rex pane."
+    },
+    {
+      "name": "rex-doc (rdxt)",
+      "url": "https://github.com/travelingflwr/rex-doc",
+      "category": "Previews and media",
+      "description": "Reads and edits Markdown as terminal text, with Rex palette actions and floating document panes."
+    },
+    {
+      "name": "rex-docx",
+      "url": "https://github.com/silverlila/rex-docx",
+      "category": "Previews and media",
+      "description": "Previews and edits Word documents beside coding agents in Rex panes on macOS."
+    },
+    {
+      "name": "rex-nobeta-icon",
+      "url": "https://github.com/Stanzilla/rex-nobeta-icon",
+      "category": "Themes and appearance",
+      "description": "Replaces the beta app icon with the plain one; re-run after each update."
+    },
+    {
+      "name": "rex-themes",
+      "url": "https://github.com/AlbertoBarrago/rex-themes",
+      "category": "Themes and appearance",
+      "description": "Theme library and CLI for previewing and importing Rex themes."
+    },
+    {
+      "name": "rex-theme-importer",
+      "url": "https://github.com/alexrlocke/rex-theme-importer",
+      "category": "Themes and appearance",
+      "description": "Fzf picker for previewing Ghostty themes and importing them into Rex."
+    },
+    {
+      "name": "rexeme",
+      "url": "https://github.com/DeepanshuMishraa/rexeme",
+      "category": "Themes and appearance",
+      "description": "Applies Rex's theme to 52 editors, terminals, and CLI tools on macOS."
+    },
+    {
+      "name": "rex-statusline",
+      "url": "https://github.com/kenbanks-peng/rex-statusline",
+      "category": "Themes and appearance",
+      "description": "Oh My Posh status line shared by Rex terminal splits."
+    },
+    {
+      "name": "Catppuccin for Rex",
+      "url": "https://github.com/Yahddyyp/rex",
+      "category": "Themes and appearance",
+      "description": "Provides all four Catppuccin palettes as importable Rex themes."
+    },
+    {
+      "name": "rex-image-paste",
+      "url": "https://github.com/pablasso/rex-image-paste",
+      "category": "Workflow utilities",
+      "description": "Paste images into remote hosts with `Cmd+Shift+V`."
+    },
+    {
+      "name": "logi-rex",
+      "url": "https://github.com/aruniverse/logi-rex",
+      "category": "Workflow utilities",
+      "description": "Maps Logitech controls to Rex tabs, panes, and sessions."
+    },
+    {
+      "name": "RAFT",
+      "url": "https://github.com/theboxer/raft",
+      "category": "Workflow utilities",
+      "description": "Nine floating terminal slots per session, tab, or pane."
+    },
+    {
+      "name": "Courier",
+      "url": "https://github.com/abhi-reducto/courier",
+      "category": "Workflow utilities",
+      "description": "Menu bar app for macOS that sends files over SSH and pastes their remote paths."
+    },
+    {
+      "name": "Rex Floaters",
+      "url": "https://github.com/enkelm/rex-floaters",
+      "category": "Workflow utilities",
+      "description": "Reusable floating terminals for tools such as LazyGit and btop."
+    },
+    {
+      "name": "rex8s",
+      "url": "https://github.com/vitalbh/rex8s",
+      "category": "Workflow utilities",
+      "description": "Kubernetes toolkit with cluster panes, log splits, and rollout status."
+    },
+    {
+      "name": "heypad",
+      "url": "https://github.com/travelingflwr/heypad",
+      "category": "Workflow utilities",
+      "description": "HEY email client rendered in Rex panes."
+    },
+    {
+      "name": "RexDeck",
+      "url": "https://github.com/Mathews-Tom/RexDeck",
+      "category": "Workflow utilities",
+      "description": "Opt-in integrations for terminal tools and API views in native panes."
+    },
+    {
+      "name": "Herdrex",
+      "url": "https://github.com/elonnzhang/Herdrex",
+      "category": "Workflow utilities",
+      "description": "Serves a Herdr server as a Rex host, so Rex.app can drive Herdr's panes."
+    },
+    {
+      "name": "Pulse for Rex",
+      "url": "https://github.com/fatwang2/Pulse/tree/main/rex",
+      "category": "Workflow utilities",
+      "description": "Shows stock and crypto watchlists with price charts in a Rex pane."
+    },
+    {
+      "name": "smart-title-rex",
+      "url": "https://github.com/TaterDoge/smart-title-rex",
+      "category": "Workflow utilities",
+      "description": "Renames tabs from the focused terminal's recent output, using an OpenAI-compatible model."
+    },
+    {
+      "name": "nu-rex-integration",
+      "url": "https://github.com/fdncred/nu-rex-integration",
+      "category": "Workflow utilities",
+      "description": "Connects Nushell tables and hooks to Rex pickers, pane status, layouts, and remote commands."
+    },
+    {
+      "name": "My Rex Plugins",
+      "url": "https://github.com/alessaba/rex_plugins",
+      "category": "Workflow utilities",
+      "description": "Lua plugins for Docker shells, shell history, layouts, Python environments, and serial connections."
+    },
+    {
+      "name": "Milo",
+      "url": "https://github.com/mcc0x/milo",
+      "category": "Workflow utilities",
+      "description": "Shows a file tree, Git history, and diffs in Rex panes with per-project layouts."
+    },
+    {
+      "name": "ha-rex-server",
+      "url": "https://github.com/aranw/ha-rex-server",
+      "category": "Workflow utilities",
+      "description": "Runs a Rex terminal server on a Home Assistant machine."
+    },
+    {
+      "name": "notirex",
+      "url": "https://github.com/omenlog/notirex",
+      "category": "Workflow utilities",
+      "description": "Shows native macOS notifications from Rex custom actions without taking keyboard focus."
+    },
+    {
+      "name": "tman",
+      "url": "https://github.com/kkukshtel/tman",
+      "category": "Workflow utilities",
+      "description": "Runs tasks from VS Code `tasks.json` files in floating Rex panes."
+    },
+    {
+      "name": "rex-auto-title",
+      "url": "https://github.com/Ziy1-Tan/rex-auto-title",
+      "category": "Workflow utilities",
+      "description": "Names tabs from their folder, Git branch, and Claude Code, Codex, or Pi conversation without an LLM."
+    },
+    {
+      "name": "rexpresence",
+      "url": "https://github.com/Luqueee/rexpresence",
+      "category": "Workflow utilities",
+      "description": "Shares the active Rex tool and group through Discord Rich Presence, with pause and privacy controls."
+    },
+    {
+      "name": "rex-iroh",
+      "url": "https://tangled.org/isaaccorbrey.com/rex-iroh",
+      "category": "Workflow utilities",
+      "description": "Connects Rex clients and servers through paired iroh tunnels on Linux and macOS without requiring a VPN."
+    },
+    {
+      "name": "Persistent scratch terminal",
+      "url": "https://gist.github.com/abizer/ce462d8b8e858b132b515fc55a61bb54",
+      "category": "Workflow utilities",
+      "description": "Lua action that toggles one persistent floating shell per Rex session without stopping its programs."
+    },
+    {
+      "name": "rake-osc7501",
+      "url": "https://github.com/cosgroveb/rake-osc7501",
+      "category": "Workflow utilities",
+      "description": "Reports Rake task activity and outcomes through OSC 7501 for supporting terminals such as Rex."
+    },
+    {
+      "name": "LazyRex",
+      "url": "https://github.com/lazy-rex/LazyRex",
+      "category": "Frameworks",
+      "description": "Plugin hub with versioned plugins, dependencies, and cross-server messaging."
+    },
+    {
+      "name": "Amber",
+      "url": "https://github.com/rawnly/amber",
+      "category": "Frameworks",
+      "description": "Lua plugin manager with versions and a lockfile, formerly Rex Plugin Manager."
+    },
+    {
+      "name": "rexuikit",
+      "url": "https://github.com/dphaener/rexuikit",
+      "category": "Frameworks",
+      "description": "Go toolkit for building Rex UIs: floating layers, splits, forms, and dialogs."
+    },
+    {
+      "name": "rexui",
+      "url": "https://github.com/Akzestia/rexui",
+      "category": "Frameworks",
+      "description": "UI library for Rex with a macOS app and bundled designs."
+    },
+    {
+      "name": "rexdk",
+      "url": "https://github.com/alpha-og/rexdk",
+      "category": "Frameworks",
+      "description": "Rust SDK with typed bindings and lifecycle management for building Rex clients."
+    },
+    {
+      "name": "lazy.rex",
+      "url": "https://github.com/TaterDoge/lazy.rex",
+      "category": "Frameworks",
+      "description": "Lazy.nvim-style plugin manager for Rex with declarative specs and self-install on first startup."
+    },
+    {
+      "name": "Ashlar",
+      "url": "https://git.cafe/versecafe/ashlar",
+      "category": "Frameworks",
+      "description": "Solid-based terminal UI framework with Rex capability detection and OSC 7501 program status reporting."
+    },
+    {
+      "name": "rex-orbit",
+      "url": "https://github.com/benhid/rex-orbit",
+      "category": "Fun",
+      "description": "Your Claude Code agents as pixel bots orbiting a dinosaur."
+    },
+    {
+      "name": "pokemon-rex",
+      "url": "https://github.com/anthonymq/pokemon-rex",
+      "category": "Fun",
+      "description": "Pokedex sidebar that gives coding agents Pokemon partners and rewards completed tasks with XP."
+    },
+    {
+      "name": "Buddr",
+      "url": "https://github.com/jsyrovy/buddr",
+      "category": "Fun",
+      "description": "Animates a pixel-art desktop pet on macOS to show agent status across local and remote Rex hosts."
+    },
+    {
+      "name": "Are we OSC 7501 yet?",
+      "url": "https://areweosc7501yet.com/",
+      "category": "Community resources",
+      "description": "Tracks terminal and program support for the Program Status Protocol."
+    },
+    {
+      "name": "Rex docs in Chinese",
+      "url": "https://github.com/lingengyuan/rex-docs-zh",
+      "category": "Community resources",
+      "description": "Unofficial Chinese translations of public Rex documentation, with links to the originals."
+    },
+    {
+      "name": "Rex",
+      "url": "https://www.superlogical.com/rex",
+      "category": "Official resources",
+      "description": "Product page."
+    },
+    {
+      "name": "Documentation",
+      "url": "https://www.superlogical.com/rex/docs",
+      "category": "Official resources",
+      "description": "Lua config, keybindings, CLI, and the server API."
+    }
+  ]
+}

@@ -2,7 +2,17 @@
 
 Read `CONTRIBUTING.md` for entry criteria and the update workflow. Inspect Git status before editing and preserve existing changes.
 
-## Refreshing the list
+## This fork: DOM-only discovery
+
+The user controls Discord browsing. Do not use DiscordChatExporter, Discord APIs, Discord tokens, automated navigation, clicks, or scrolling for this fork. The inherited API-export instructions below describe upstream history, not authorization to use them.
+
+Use `python3 scripts/new-from-export.py --format dom /path/to/recordings --json` for offline candidate discovery from owner-controlled DOM recorder JSONL files. Only Rex Beta's showcase channel is eligible. Keep raw captures, provenance, and candidate reports outside tracked files or under ignored `.local/`.
+
+Verify public project functionality and installation in its own documentation before adding it. Defer missing, design-only, or ambiguous projects. Public output must not include raw Discord text, author identities, message permalinks, signed attachment URLs, local paths, or credentials. Do not execute discovered install commands.
+
+README.md is the catalog source of truth. After edits, run `python3 scripts/update-stars.py`, then `python3 scripts/catalog.py`. Validate with unit tests, `python3 scripts/catalog.py --check`, `npx --yes awesome-lint`, and `git diff --check`. Follow the user’s publication scope; never post to Discord.
+
+## Upstream refresh workflow (not used by this fork)
 
 - Use the installed DiscordChatExporter through `python3 scripts/update-from-showcase.py`. Do not rebuild a custom Discord API scraper.
 - The wrapper exports the showcase channel only (never threads) as JSON, then scans for GitHub repositories absent from `README.md`.

@@ -12,9 +12,34 @@ Please include only projects that:
 - link to their own repository or site, not to Rex downloads, invites, or beta-only channels;
 - have a README explaining what they do and how to install them.
 
+Community resources may instead provide documentation or compatibility references; keep them in their own section, not among installable plugins.
+
 Keep descriptions factual and start them with a capital letter ("Menu bar app for macOS", not "macOS menu bar app"). List new entries at the end of their section. Leave off the star badge: a workflow adds it after merging.
 
-## Maintaining
+## This fork: refresh from local DOM recordings
+
+This fork uses only the user's existing local recordings, not Discord APIs or tokens. Browse and scroll Discord yourself; the recorder saves rendered message fragments locally. To find unlisted GitHub projects without connecting to Discord:
+
+```sh
+python3 scripts/new-from-export.py --format dom /path/to/discord-recorder/sessions --json > .local/candidates.json
+```
+
+Create `.local/` first if needed. Do not commit recordings, candidate reports, message text, author names, Discord message links, or signed attachment URLs. The importer filters to Rex Beta's showcase channel, deduplicates repository mentions, and preserves local evidence for review; it does not navigate, download projects, or publish anything. Fragments can be incomplete and references can be incidental, so verify every candidate against its public project documentation. Standalone sites and gists still need manual review.
+
+The README remains the source of truth. After editing it:
+
+```sh
+python3 scripts/update-stars.py
+python3 scripts/catalog.py
+python3 scripts/catalog.py --search worktree
+python3 scripts/catalog.py --check
+```
+
+`catalog.json` is a generated public index of names, project URLs, categories, and short descriptions only. Do not edit it by hand. The CI check verifies it matches the README. Listing does not imply security review or compatibility with your installed Rex version.
+
+## Upstream maintenance workflow
+
+The following inherited workflow is retained for reference. Do not use its Discord export or token instructions for this fork; use the DOM-only workflow above.
 
 `scripts/new-from-export.py` lists GitHub repositories mentioned in a Discord channel export (DiscordChatExporter JSON) that aren't in the list yet. CI runs the unit tests and `awesome-lint` on every change, and pull requests also check the links they add. Every Monday, the Maintain workflow runs `scripts/maintain-links.py`: renamed repositories get their new URLs, deleted ones are removed, and links it can't repair are listed in the run summary. Only the scripts' own bugs can fail it. Entries that link to a GitHub repository show a live shields.io star badge right after the name. Whenever `README.md` changes on `main`, the Stars workflow runs `scripts/update-stars.py` to add any missing badges and commits the result. Run it locally with `python3 scripts/update-stars.py`, or add `--check` to report missing badges without writing. To announce an update in the showcase channel, `python3 scripts/render-images.py --since REV --announcement PATH` renders the projects added since a revision, grouped by section (uses headless Google Chrome). `--preview PATH` renders a card of every section and its most-starred projects. The README banner (`assets/banner.jpg`) and the card GitHub shows when the repository link is shared (`assets/social-preview.png`, the same art under GitHub's 1 MB limit) are hand-made. GitHub has no API for the social preview, so upload changes under Settings > General > Social preview.
 

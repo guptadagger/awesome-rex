@@ -25,15 +25,16 @@ jobs:
       - run: python3 scripts/maintain-links.py
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python3 scripts/catalog.py
       - run: npx --yes awesome-lint
       - name: Commit repairs
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md catalog.json; then
             echo "No repairs needed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Repair renamed and deleted project links" -- README.md
+          git commit -m "Repair renamed and deleted project links" -- README.md catalog.json
           git pull --rebase --quiet origin main
           git push

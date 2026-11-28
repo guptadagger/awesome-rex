@@ -17,6 +17,7 @@ jobs:
         with:
           fetch-depth: 0
       - run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - run: python3 scripts/catalog.py --check
       - run: npx --yes awesome-lint
 
   # Only the links a pull request adds, so contributors hear about their own typos

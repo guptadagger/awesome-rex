@@ -23,15 +23,16 @@ jobs:
         with:
           fetch-depth: 0
       - run: python3 scripts/update-stars.py
+      - run: python3 scripts/catalog.py
       - run: npx --yes awesome-lint
       - name: Commit added badges
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md catalog.json; then
             echo "Every repository entry has a star badge."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add star badges to new entries" -- README.md
+          git commit -m "Add star badges to new entries" -- README.md catalog.json
           git pull --rebase --quiet origin main
           git push

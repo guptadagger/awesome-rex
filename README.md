@@ -4,6 +4,8 @@
 
 A curated list of public tools, plugins, and integrations for Rex, the terminal workspace by Superlogical, built on its documented Lua config, CLI, and server API. Rex is in closed beta, so most of these are early and move fast. *demo* links go to a GIF, video, or screenshot.
 
+This fork adds projects verified from public project documentation and provides a [searchable JSON catalog](catalog.json). The README is the source of truth; `python3 scripts/catalog.py` rebuilds the index. Discovery uses local, user-recorded DOM snapshots only; raw recordings and private provenance are not published. Listing is not a security audit or endorsement.
+
 ## Contents
 
 - [Sessions and workspaces](#sessions-and-workspaces)
@@ -19,6 +21,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Workflow utilities](#workflow-utilities)
 - [Frameworks](#frameworks)
 - [Fun](#fun)
+- [Community resources](#community-resources)
 - [Official resources](#official-resources)
 
 ## Sessions and workspaces
@@ -41,6 +44,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [summon](https://github.com/juan294/summon) ![Stars](https://img.shields.io/github/stars/juan294/summon?style=social) - CLI that launches multi-pane project workspaces as Rex sessions, with layout presets.
 - [rex-projects](https://github.com/almonk/rex-projects) ![Stars](https://img.shields.io/github/stars/almonk/rex-projects?style=social) - Opens sessions in projects and existing or new Git worktrees through native pickers.
 - [git-wt](https://github.com/alde/git-wt) ![Stars](https://img.shields.io/github/stars/alde/git-wt?style=social) - Opens Git worktrees in branch tabs grouped into one Rex session per repository.
+- [rox](https://github.com/chrisdmacrae/rox) ![Stars](https://img.shields.io/github/stars/chrisdmacrae/rox?style=social) - Creates project workspaces in containers or Tart VMs with their own checkout, Rex server, and sessions.
 
 ## Recovery
 
@@ -54,6 +58,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-agents](https://github.com/oliver-kriska/rex-agents) ![Stars](https://img.shields.io/github/stars/oliver-kriska/rex-agents?style=social) - Restores Claude Code and Amp conversations after restarts and saves projects to reopen later.
 - [rex-resurrect](https://github.com/ekristen/rex-resurrect) ![Stars](https://img.shields.io/github/stars/ekristen/rex-resurrect?style=social) - Resumes Claude Code, Codex, and Copilot CLI conversations in their original panes after restarts.
 - [nvim-osc7577](https://github.com/jeffrom/nvim-osc7577) ![Stars](https://img.shields.io/github/stars/jeffrom/nvim-osc7577?style=social) - Lets Rex resume Neovim sessions through OSC 7577.
+- [opencode-osc7577](https://github.com/oriori1703/opencode-osc7577) ![Stars](https://img.shields.io/github/stars/oriori1703/opencode-osc7577?style=social) - Reports OpenCode sessions through OSC 7577 so Rex can resume them after a restart.
 
 ## Clients
 
@@ -67,6 +72,9 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ColliePWA](https://github.com/AltanS/collie) ![Stars](https://img.shields.io/github/stars/AltanS/collie?style=social) - Self-hosted mobile web app with experimental support for reading and replying to agents in Rex.
 - [Chuchu](https://github.com/jossephus/chuchu) ![Stars](https://img.shields.io/github/stars/jossephus/chuchu?style=social) - Android SSH client with a built-in Rex connection for browsing sessions and opening panes over Tailscale.
 - [rweb](https://github.com/lexlapax/rweb) ![Stars](https://img.shields.io/github/stars/lexlapax/rweb?style=social) - Web client for viewing and controlling Rex sessions from a phone, tablet, or laptop.
+- [Rex Client for Linux](https://github.com/moejay/rex-client-linux-temp) ![Stars](https://img.shields.io/github/stars/moejay/rex-client-linux-temp?style=social) - Unofficial alpha Linux client with sessions, tabs, and split panes (build from source; Rex API revision 13).
+- [TermRover](https://termrover.sh/) - iOS and Android terminal client for Rex sessions, tabs, and native panes over SSH.
+- [Herdr (Rex-backend fork)](https://github.com/nicosuave/herdr-app/tree/rex-backend) - Source-build desktop client that maps Herdr spaces, tabs, and splits to local Rex sessions (rex-backend branch only).
 
 ## Coding agents
 
@@ -97,6 +105,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-gascity](https://github.com/docbobo/rex-gascity) ![Stars](https://img.shields.io/github/stars/docbobo/rex-gascity?style=social) - Runs Gas City agents in native Rex panes.
 - [Agent Letterbox for Rex](https://github.com/SimonMallas/agent-letterbox-rex) ![Stars](https://img.shields.io/github/stars/SimonMallas/agent-letterbox-rex?style=social) - Delivers local messages between coding agents and alerts recipients in their Rex panes.
 - [mic-serve](https://github.com/slevin-7/mic-serve) ![Stars](https://img.shields.io/github/stars/slevin-7/mic-serve?style=social) - Forwards Mac microphone audio over SSH for Claude Code dictation in remote Linux Rex sessions.
+- [bullpen](https://github.com/jacobabahn/bullpen) ![Stars](https://img.shields.io/github/stars/jacobabahn/bullpen?style=social) - Runs coordinator and worker agents in Rex panes with isolated Git worktrees, reviewers, and a task board.
 
 ## Agent dashboards
 
@@ -189,6 +198,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [mddog](https://github.com/qu8n/mddog) ![Stars](https://img.shields.io/github/stars/qu8n/mddog?style=social) - Renders Markdown with images, diagrams, and live reload in Rex on macOS.
 - [rexsim](https://github.com/krozniata/rexsim) ![Stars](https://img.shields.io/github/stars/krozniata/rexsim?style=social) - Lets coding agents open iOS simulators and Android emulators in a pane beside them. ([demo](https://github.com/krozniata/rexsim/blob/main/docs/demo.gif))
 - [Peek](https://github.com/terryops/peek) ![Stars](https://img.shields.io/github/stars/terryops/peek?style=social) - Shows agent files in floating macOS preview cards with shortcuts back to the originating Rex pane.
+- [rex-doc (rdxt)](https://github.com/travelingflwr/rex-doc) ![Stars](https://img.shields.io/github/stars/travelingflwr/rex-doc?style=social) - Reads and edits Markdown as terminal text, with Rex palette actions and floating document panes.
+- [rex-docx](https://github.com/silverlila/rex-docx) ![Stars](https://img.shields.io/github/stars/silverlila/rex-docx?style=social) - Previews and edits Word documents beside coding agents in Rex panes on macOS.
 
 ## Themes and appearance
 
@@ -218,6 +229,11 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ha-rex-server](https://github.com/aranw/ha-rex-server) ![Stars](https://img.shields.io/github/stars/aranw/ha-rex-server?style=social) - Runs a Rex terminal server on a Home Assistant machine.
 - [notirex](https://github.com/omenlog/notirex) ![Stars](https://img.shields.io/github/stars/omenlog/notirex?style=social) - Shows native macOS notifications from Rex custom actions without taking keyboard focus.
 - [tman](https://github.com/kkukshtel/tman) ![Stars](https://img.shields.io/github/stars/kkukshtel/tman?style=social) - Runs tasks from VS Code `tasks.json` files in floating Rex panes.
+- [rex-auto-title](https://github.com/Ziy1-Tan/rex-auto-title) ![Stars](https://img.shields.io/github/stars/Ziy1-Tan/rex-auto-title?style=social) - Names tabs from their folder, Git branch, and Claude Code, Codex, or Pi conversation without an LLM.
+- [rexpresence](https://github.com/Luqueee/rexpresence) ![Stars](https://img.shields.io/github/stars/Luqueee/rexpresence?style=social) - Shares the active Rex tool and group through Discord Rich Presence, with pause and privacy controls.
+- [rex-iroh](https://tangled.org/isaaccorbrey.com/rex-iroh) - Connects Rex clients and servers through paired iroh tunnels on Linux and macOS without requiring a VPN.
+- [Persistent scratch terminal](https://gist.github.com/abizer/ce462d8b8e858b132b515fc55a61bb54) - Lua action that toggles one persistent floating shell per Rex session without stopping its programs.
+- [rake-osc7501](https://github.com/cosgroveb/rake-osc7501) ![Stars](https://img.shields.io/github/stars/cosgroveb/rake-osc7501?style=social) - Reports Rake task activity and outcomes through OSC 7501 for supporting terminals such as Rex.
 
 ## Frameworks
 
@@ -227,12 +243,18 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexui](https://github.com/Akzestia/rexui) ![Stars](https://img.shields.io/github/stars/Akzestia/rexui?style=social) - UI library for Rex with a macOS app and bundled designs.
 - [rexdk](https://github.com/alpha-og/rexdk) ![Stars](https://img.shields.io/github/stars/alpha-og/rexdk?style=social) - Rust SDK with typed bindings and lifecycle management for building Rex clients.
 - [lazy.rex](https://github.com/TaterDoge/lazy.rex) ![Stars](https://img.shields.io/github/stars/TaterDoge/lazy.rex?style=social) - Lazy.nvim-style plugin manager for Rex with declarative specs and self-install on first startup.
+- [Ashlar](https://git.cafe/versecafe/ashlar) - Solid-based terminal UI framework with Rex capability detection and OSC 7501 program status reporting.
 
 ## Fun
 
 - [rex-orbit](https://github.com/benhid/rex-orbit) ![Stars](https://img.shields.io/github/stars/benhid/rex-orbit?style=social) - Your Claude Code agents as pixel bots orbiting a dinosaur. ([demo](https://github.com/benhid/rex-orbit/blob/main/assets/demo-light.png))
 - [pokemon-rex](https://github.com/anthonymq/pokemon-rex) ![Stars](https://img.shields.io/github/stars/anthonymq/pokemon-rex?style=social) - Pokedex sidebar that gives coding agents Pokemon partners and rewards completed tasks with XP.
 - [Buddr](https://github.com/jsyrovy/buddr) ![Stars](https://img.shields.io/github/stars/jsyrovy/buddr?style=social) - Animates a pixel-art desktop pet on macOS to show agent status across local and remote Rex hosts.
+
+## Community resources
+
+- [Are we OSC 7501 yet?](https://areweosc7501yet.com/) - Tracks terminal and program support for the Program Status Protocol.
+- [Rex docs in Chinese](https://github.com/lingengyuan/rex-docs-zh) ![Stars](https://img.shields.io/github/stars/lingengyuan/rex-docs-zh?style=social) - Unofficial Chinese translations of public Rex documentation, with links to the originals.
 
 ## Official resources
 
